@@ -1,0 +1,41 @@
+{
+    "asset": "ebf2ee64ae81421438208e4ee582fd84",
+    "fileName": "01a0a7e5-86b7-712a-9f25-ec0eb110baed.png",
+    "prompt": "A high-quality 2D game UI button sprite in MapleStory art style. The button is a rounded rectangle with a thick, polished gold border and a shiny, glossy surface. The text 'AUTO' is centered at the top and 'ON' is centered below it, in a bold, bubbly, colorful 3D-like cartoon font. The button is vibrant golden-yellow and bright cyan-blue, with a bright energetic inner glow. Isolated on a solid white background. Clean vector-like edges.",
+    "negativePrompt": "",
+    "model": "gemini-3.1-flash",
+    "modelName": "Gemini 3.1 Nano Banana 2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "856554da9a43bc140b4efa835f355113",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0,
+    "dynamicParams": {
+        "serializedData": []
+    }
+}

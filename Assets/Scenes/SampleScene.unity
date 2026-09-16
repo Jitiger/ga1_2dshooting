@@ -384,7 +384,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1206005349077091292, guid: 856554da9a43bc140b4efa835f355113, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ebf2ee64ae81421438208e4ee582fd84, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -414,8 +414,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d4975b37cbd183418b01586daf9cf48, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI_AutoButton
-  _onSprite: {fileID: 1206005349077091292, guid: 856554da9a43bc140b4efa835f355113, type: 3}
-  _offSprite: {fileID: 2475711161320758719, guid: 8c75d4ff93f704447b8c2100116a0fcf, type: 3}
+  _onSprite: {fileID: 21300000, guid: ebf2ee64ae81421438208e4ee582fd84, type: 3}
+  _offSprite: {fileID: 21300000, guid: 02772764ddb01ca4592cbb6e53c0243c, type: 3}
   _myImage: {fileID: 0}
 --- !u!82 &244608908
 AudioSource:

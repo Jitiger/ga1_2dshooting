@@ -1,0 +1,41 @@
+{
+    "asset": "02772764ddb01ca4592cbb6e53c0243c",
+    "fileName": "01a0a7e5-8de8-7f6b-972c-e2457fc1d624.png",
+    "prompt": "A high-quality 2D game UI button sprite in MapleStory art style, matching the size and shape of the 'AUTO ON' version. The button is a rounded rectangle with a thick, dark silver-gray border and a matte surface. The text 'AUTO' is centered at the top and 'OFF' is centered below it, in a bold, bubbly, 3D-like cartoon font. The color scheme is inactive, dimmed, using slate gray and dark navy tones with no glow. Isolated on a solid white background. Clean vector-like edges.",
+    "negativePrompt": "",
+    "model": "gemini-3.1-flash",
+    "modelName": "Gemini 3.1 Nano Banana 2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "8c75d4ff93f704447b8c2100116a0fcf",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0,
+    "dynamicParams": {
+        "serializedData": []
+    }
+}

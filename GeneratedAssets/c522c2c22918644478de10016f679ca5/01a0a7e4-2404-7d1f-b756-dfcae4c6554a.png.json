@@ -1,0 +1,41 @@
+{
+    "asset": "c522c2c22918644478de10016f679ca5",
+    "fileName": "01a0a7e4-2404-7d1f-b756-dfcae4c6554a.png",
+    "prompt": "A vibrant 2D game UI button in MapleStory art style. The button features the text 'AUTO ON' in a bold, bubbly, colorful 3D-like cartoon font. The color scheme is bright golden yellow and energetic cyan, with a thick polished glossy border and a noticeable inner glow. Rounded rectangular shape. High quality, clean vector-like edges, polished fantasy RPG UI asset. Isolated on a solid white background.",
+    "negativePrompt": "",
+    "model": "game-ui-essentials-2",
+    "modelName": "Game UI Essentials 2.0",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "856554da9a43bc140b4efa835f355113",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0,
+    "dynamicParams": {
+        "serializedData": []
+    }
+}
